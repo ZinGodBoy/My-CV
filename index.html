@@ -1416,6 +1416,26 @@ header nav .nav-magnifier{opacity:.35;}
         }
 
     </style>
+<style>
+        /* Skills section — Tạ Đăng Khôi / ZinGodBoy */
+        .skills-section{position:relative;z-index:10;padding:110px 32px 120px;background:linear-gradient(180deg,rgba(6,9,19,0),rgba(9,15,28,.72),rgba(6,9,19,0));}
+        .skills-shell{max-width:1180px;margin:0 auto;}
+        .skills-heading{max-width:720px;margin-bottom:42px;}
+        .skills-eyebrow{margin:0 0 10px;color:#60a5fa;font-size:12px;font-weight:800;letter-spacing:.2em;}
+        .skills-heading h2{margin:0;color:#fff;font-size:clamp(38px,6vw,68px);line-height:1;letter-spacing:-.055em;}
+        .skills-lead{margin:18px 0 0;color:#9ca3af;font-size:16px;line-height:1.7;max-width:650px;}
+        .skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+        .skill-card{position:relative;min-height:230px;padding:26px;border:1px solid rgba(255,255,255,.11);border-radius:22px;background:linear-gradient(145deg,rgba(17,24,39,.78),rgba(10,15,26,.62));box-shadow:0 18px 50px rgba(0,0,0,.16);transition:transform .25s ease,border-color .25s ease,background .25s ease;overflow:hidden;}
+        .skill-card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 90% 0%,rgba(59,130,246,.14),transparent 38%);pointer-events:none;}
+        .skill-card:hover{transform:translateY(-6px);border-color:rgba(96,165,250,.38);background:linear-gradient(145deg,rgba(20,31,52,.88),rgba(10,15,26,.72));}
+        .skill-number{display:block;color:#60a5fa;font:700 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;margin-bottom:28px;}
+        .skill-card h3{position:relative;margin:0 0 10px;color:#f8fafc;font-size:21px;letter-spacing:-.02em;}
+        .skill-card p{position:relative;margin:0;color:#9ca3af;font-size:14px;line-height:1.65;min-height:68px;}
+        .skill-tags{position:relative;display:flex;flex-wrap:wrap;gap:7px;margin-top:20px;}
+        .skill-tags span{padding:6px 10px;border:1px solid rgba(255,255,255,.1);border-radius:999px;background:rgba(255,255,255,.045);color:#cbd5e1;font-size:11px;font-weight:650;}
+        @media(max-width:900px){.skills-section{padding:90px 24px}.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+        @media(max-width:560px){.skills-section{padding:76px 18px}.skills-grid{grid-template-columns:1fr}.skill-card{min-height:auto}.skill-card p{min-height:auto;}.skills-heading h2{font-size:44px;}}
+</style>
 </head>
 <body>
     <!-- ZinGodBoy / Modern artistic intro loader -->
@@ -1617,7 +1637,56 @@ header nav .nav-magnifier{opacity:.35;}
         </div>
     </section>
 
-    <section class="portfolio-section contact-community-section" id="contact" aria-labelledby="contact-section-title">
+        
+    <section class="skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="skills-shell">
+            <div class="skills-heading">
+                <p class="skills-eyebrow">NĂNG LỰC &amp; CÔNG NGHỆ</p>
+                <h2 id="skills-title">KỸ NĂNG</h2>
+                <p class="skills-lead">Những kỹ năng mình đang học tập, thực hành và phát triển trong quá trình học Công nghệ Thông tin.</p>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <span class="skill-number">01</span>
+                    <h3>Lập trình &amp; Web</h3>
+                    <p>C/C++, HTML5, CSS3, JavaScript và Responsive Web Design.</p>
+                    <div class="skill-tags"><span>C/C++</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-number">02</span>
+                    <h3>Công cụ phát triển</h3>
+                    <p>Quản lý mã nguồn, phát triển và triển khai dự án cá nhân.</p>
+                    <div class="skill-tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Docker</span></div>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-number">03</span>
+                    <h3>Hệ thống &amp; Server</h3>
+                    <p>Windows, Linux cơ bản, networking và quản trị Minecraft Server.</p>
+                    <div class="skill-tags"><span>Windows</span><span>Linux</span><span>Networking</span><span>Server</span></div>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-number">04</span>
+                    <h3>UI/UX &amp; Design</h3>
+                    <p>Thiết kế giao diện responsive, theme, animation và trải nghiệm người dùng.</p>
+                    <div class="skill-tags"><span>UI/UX</span><span>Responsive</span><span>Animation</span><span>Canva</span></div>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-number">05</span>
+                    <h3>AI &amp; Công nghệ</h3>
+                    <p>Sử dụng AI để hỗ trợ học tập, phân tích code, documentation và phát triển sản phẩm.</p>
+                    <div class="skill-tags"><span>AI Tools</span><span>Prompting</span><span>Documentation</span></div>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-number">06</span>
+                    <h3>Định hướng</h3>
+                    <p>Full-Stack Development, Web Development, UI/UX và System/Server Administration.</p>
+                    <div class="skill-tags"><span>Full-Stack</span><span>Web</span><span>UI/UX</span><span>System</span></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+<section class="portfolio-section contact-community-section" id="contact" aria-labelledby="contact-section-title">
         <div class="contact-titlebar">
             <h2 id="contact-section-title">Liên hệ với tôi</h2>
         </div>
